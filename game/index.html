@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ash Terrace — Seed Courier of the Volcano Slope</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; min-height: 100%;
+    background: #17101f;
+    display: flex; align-items: center; justify-content: center;
+    font-family: system-ui, sans-serif;
+  }
+  #wrap { width: min(1280px, 100vw); }
+  canvas {
+    display: block; width: 100%; height: auto; aspect-ratio: 1280 / 480;
+    background: #2c1c4e; border-radius: 6px;
+    box-shadow: 0 18px 60px rgba(0,0,0,0.55);
+  }
+  #test-result { display: none; color: #b8ffc0; white-space: pre-wrap; font-size: 13px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="480"></canvas>
+  <pre id="test-result"></pre>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
